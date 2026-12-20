@@ -20,7 +20,7 @@ interface CustomConfig extends ConfigurationSchema {
   sandboxOnly: boolean;
 }
 
-describe.sequential('configuration loader', () => {
+describe('configuration loader', { concurrent: false }, () => {
   afterEach(() => {
     vi.unstubAllEnvs();
   });

@@ -9,7 +9,7 @@ import {
   isTest,
 } from '../src/env.js';
 
-describe.sequential('service environment', () => {
+describe('service environment', { concurrent: false }, () => {
   afterEach(() => {
     vi.unstubAllEnvs();
   });
